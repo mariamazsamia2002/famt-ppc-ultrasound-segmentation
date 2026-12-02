@@ -1,8 +1,10 @@
-FAMT-PPC: Frequency-Aware Mean Teacher with Probabilistic Prototype Classifier
+
+
+# FAMT-PPC: Frequency-Aware Mean Teacher with Probabilistic Prototype Classifier
 
 Semi-supervised multi-organ ultrasound tumor segmentation using a Haar DWT front-end, Attention U-Net backbone, and Probabilistic Prototype Classifier within a Mean Teacher framework.
 
-#Overview
+## Overview
 
 This repository contains the implementation of the **FAMT-PPC** framework for semi-supervised medical image segmentation across multiple ultrasound domains. The method addresses the challenge of limited labeled data in medical imaging by combining:
 
@@ -18,7 +20,7 @@ The framework is evaluated on three publicly available ultrasound datasets:
 
 | Dataset | Organ | Images | Source |
 |---------|-------|--------|--------|
-| **BUSI_WHU** | Breast | 927 | [https://www.nature.com/articles/s41598-018-27222-6] |
+| **BUSI_WHU** | Breast | 927 | [Kaggle](https://www.kaggle.com/datasets/jihad000/newbusi) |
 | **MMOTU** | Ovarian | ~1,469 | [Kaggle](https://www.kaggle.com/datasets/orvile/mmotu-ovarian-ultrasound-images-dataset) |
 | **TN3K** | Thyroid | ~3,493 | [Kaggle](https://www.kaggle.com/datasets/tjahan/tn3k-thyroid-nodule-region-segmentation-dataset) |
 
@@ -31,7 +33,8 @@ The framework is evaluated on three publicly available ultrasound datasets:
 
 ## Architecture
 
-   Input Image
+```
+Input Image
     │
     ├─── Haar DWT ──→ [LL, LH, HL, HH] ──→ Concat ──→ Attention U-Net Encoder
     │                        │
@@ -46,7 +49,7 @@ The framework is evaluated on three publicly available ultrasound datasets:
     └─── PPC: Bayesian prototype matching ──→ Probabilistic predictions
               │
               └─── Mean Teacher (EMA) ──→ Pseudo-labels + Confidence masks
-
+```
 
 ## Key Hyperparameters
 
@@ -84,10 +87,12 @@ The framework is evaluated on three publicly available ultrasound datasets:
 
 ## Citation
 
-
+```
 @misc{famt-ppc-2026,
   title={FAMT-PPC: Frequency-Aware Mean Teacher with Probabilistic Prototype Classifier for Semi-Supervised Multi-Organ Ultrasound Tumor Segmentation},
   author={Mariam Az Samia and Tasnim Khan Tithi and Md. Zahid Hasan},
   year={2026},
   url={https://github.com/mariamazsamia2002/famt-ppc-ultrasound-segmentation}
 }
+```
+
