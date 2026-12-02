@@ -1,4 +1,4 @@
-##FAMT-PPC: Frequency-Aware Mean Teacher with Probabilistic Prototype Classifier
+FAMT-PPC: Frequency-Aware Mean Teacher with Probabilistic Prototype Classifier
 
 Semi-supervised multi-organ ultrasound tumor segmentation using a Haar DWT front-end, Attention U-Net backbone, and Probabilistic Prototype Classifier within a Mean Teacher framework.
 
@@ -31,8 +31,7 @@ The framework is evaluated on three publicly available ultrasound datasets:
 
 ## Architecture
 
-
-Input Image
+   Input Image
     │
     ├─── Haar DWT ──→ [LL, LH, HL, HH] ──→ Concat ──→ Attention U-Net Encoder
     │                        │
